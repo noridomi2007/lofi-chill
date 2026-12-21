@@ -1,0 +1,313 @@
+/* Supplemental styles for Music Categories, Track Skip & Custom Timer Editor
+   Matches original Lofi palette: #191225 / #21182e / #493144 / #ffbe96 / #d1bbd6 */
+
+.skip-btn {
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  color: #d1bbd6;
+}
+.skip-btn:hover {
+  color: #fff3e9;
+  background-color: #423049;
+}
+
+.timer-clock-btn {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 10px;
+  border-radius: 0.65rem;
+  min-height: 38px !important;
+  min-width: auto !important;
+  color: #fff3e9;
+  border: 1px dashed transparent;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+.timer-clock-btn:hover {
+  background-color: #423049;
+  border-color: #846e88;
+  color: #ffbe96;
+}
+
+.timer-edit-btn {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  color: #d1bbd6;
+}
+.timer-edit-btn:hover {
+  color: #ffbe96;
+}
+
+/* Playlist Toolbar & Filter Pills */
+.playlist-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.cat-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cat-pill {
+  min-width: auto !important;
+  min-height: 30px !important;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #d1bbd6;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: inline-flex !important;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+.cat-pill:hover {
+  background: #423049;
+  color: #fff3e9;
+}
+.cat-pill[aria-pressed="true"] {
+  background: #493144;
+  border-color: #ffbe96;
+  color: #ffbe96;
+}
+
+.playlist-subrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lofi-search-input {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 0.65rem;
+  border: 1px solid #5c4a66;
+  background: #191225;
+  color: #fff3e9;
+  font-size: 0.82rem;
+  outline: none;
+}
+.lofi-search-input::placeholder {
+  color: #9e87a6;
+}
+.lofi-search-input:focus {
+  border-color: #ffbe96;
+}
+
+.mini-action-btn {
+  min-width: auto !important;
+  min-height: 34px !important;
+  padding: 0 10px;
+  border-radius: 0.65rem !important;
+  border: 1px solid #5c4a66;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff3e9;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+.mini-action-btn:hover {
+  background: #423049;
+  border-color: #ffbe96;
+  color: #ffbe96;
+}
+
+.cat-tag {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  margin-left: 6px;
+  vertical-align: middle;
+  background: rgba(255, 190, 150, 0.14);
+  color: #ffbe96;
+}
+.cat-tag.piano {
+  background: rgba(186, 230, 253, 0.15);
+  color: #bae6fd;
+}
+.cat-tag.chill {
+  background: rgba(196, 181, 253, 0.16);
+  color: #ddd6fe;
+}
+.cat-tag.custom {
+  background: rgba(167, 243, 208, 0.16);
+  color: #a7f3d0;
+}
+
+/* Custom Timer Dialog */
+dialog.lofi-dialog {
+  color: #fff3e9;
+  background: #21182e;
+  border: 1px solid #5c4a66;
+  border-radius: 1.25rem;
+  width: min(27rem, 94vw);
+  margin: auto;
+  padding: 0;
+}
+dialog.lofi-dialog::backdrop {
+  background: #10091c99;
+}
+
+.timer-section-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #d1bbd6;
+  margin-bottom: 6px;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.preset-btn {
+  min-width: 0 !important;
+  min-height: 36px !important;
+  border-radius: 0.65rem !important;
+  border: 1px solid #5c4a66;
+  background: #191225;
+  color: #fff3e9;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.preset-btn:hover {
+  background: #423049;
+  border-color: #ffbe96;
+}
+.preset-btn.active {
+  background: #493144;
+  border-color: #ffbe96;
+  color: #ffbe96;
+}
+
+.time-inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.time-field {
+  background: #191225;
+  border: 1px solid #5c4a66;
+  border-radius: 0.75rem;
+  padding: 6px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.time-field:focus-within {
+  border-color: #ffbe96;
+}
+.time-field span {
+  font-size: 0.72rem;
+  color: #d1bbd6;
+}
+.time-field input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #fff3e9;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+}
+
+.nudge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.nudge-btn {
+  flex: 1;
+  min-width: 52px !important;
+  min-height: 32px !important;
+  border-radius: 0.55rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: #d1bbd6;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nudge-btn:hover {
+  background: #423049;
+  color: #ffbe96;
+}
+
+.label-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+.timer-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.84rem;
+}
+
+.timer-toggle-row input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #ffbe96;
+  cursor: pointer;
+}
+
+.primary-peach-btn {
+  background: #ffbe96 !important;
+  color: #241629 !important;
+  font-weight: 700;
+  font-size: 0.88rem;
+  border-radius: 999px !important;
+  padding: 0 18px;
+  min-height: 40px !important;
+  cursor: pointer;
+}
+.primary-peach-btn:hover {
+  background: #ffdab7 !important;
+}
+
+@media (max-width: 26rem) {
+  .preset-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .timer-clock-btn {
+    font-size: 1.2rem;
+    padding: 2px 6px;
+  }
+}

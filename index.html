@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#191225" />
+  <link rel="icon" type="image/png" href="./gdg_favicon.png" />
+  <title>Test GDGoC - Lofi Chill Study Space (Offline)</title>
+  <link rel="stylesheet" href="./assets/index-gPfvGpY9.css" />
+  <link rel="stylesheet" href="./assets/Lofi-WoPcNn4d.css" />
+  <link rel="stylesheet" href="./assets/lofi-extras.css" />
+</head>
+<body>
+  <div id="app" data-v-app="">
+    <div class="h-dvh bg-[var(--color-bg)] text-slate-800 dark:text-[#e8eaed] flex flex-col font-sans selection:bg-[#1a73e8] selection:text-white relative">
+      <main class="flex-1 w-full flex flex-col">
+        <section data-v-f5998b1f="" aria-labelledby="room-name" class="room relative flex flex-1 flex-col" id="lofiRoom">
+          <h1 data-v-f5998b1f="" id="room-name" class="sr-only">Lofi Chill Study Space</h1>
+
+          <!-- Pixel-art Scene & Pure-CSS Atmospheric Effects -->
+          <div data-v-b8ffa5c3="" data-v-f5998b1f="" class="scene" aria-hidden="true">
+            <div data-v-b8ffa5c3="" class="viewport">
+              <div data-v-b8ffa5c3="" class="frame">
+                <picture data-v-b8ffa5c3="">
+                  <source data-v-b8ffa5c3="" id="sceneSourcePortrait" media="(max-aspect-ratio: 2/3)" srcset="./assets/han-river-portrait-CBec9ZXT.png" />
+                  <img data-v-b8ffa5c3="" id="sceneImgWide" src="./assets/han-river-DzZX7I-w.png" alt="" width="480" height="270" class="size-full" />
+                </picture>
+                <div data-v-b8ffa5c3="" id="sceneEffectsRoot"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top-left HUD visibility toggle (Zen / Wallpaper mode) -->
+          <button data-v-f5998b1f="" type="button" id="zenToggleBtn" class="corner left-3" aria-label="Ẩn thanh điều khiển" title="Ẩn / Hiện thanh điều khiển (Phím H)">
+            <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path id="zenIconPath" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path>
+            </svg>
+          </button>
+
+          <!-- Top-right Fullscreen toggle -->
+          <button data-v-f5998b1f="" type="button" id="fullscreenBtn" class="corner right-3" aria-label="Toàn màn hình" title="Toàn màn hình">
+            <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path id="fullscreenIconPath" d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"></path>
+            </svg>
+          </button>
+
+          <!-- Bottom Controls Bar -->
+          <div data-v-f5998b1f="" class="controls" id="controlsBar">
+            <!-- Music Player -->
+            <div data-v-f5998b1f="" class="player flex items-center gap-1.5 sm:gap-2.5">
+              <button data-v-f5998b1f="" type="button" id="prevTrackBtn" class="skip-btn" aria-label="Bài trước" title="Bài trước">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M6 5h2v14H6zm3.5 7 9.5 6.5v-13z"></path>
+                </svg>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="musicPlayBtn" class="music" aria-label="Phát nhạc" title="Phát nhạc (Space)">
+                <svg data-v-f5998b1f="" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+                  <path data-v-f5998b1f="" id="musicPlayIconPath" d="M6 3.9a1 1 0 0 1 1.5-.85l13 8.1a1 1 0 0 1 0 1.7l-13 8.1A1 1 0 0 1 6 20.1Z"></path>
+                </svg>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="nextTrackBtn" class="skip-btn" aria-label="Bài tiếp theo" title="Bài tiếp theo">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M16 5h2v14h-2zM5 18.5 14.5 12 5 5.5z"></path>
+                </svg>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="openTracksBtn" class="track-picker" aria-haspopup="dialog">
+                <span data-v-f5998b1f="" class="min-w-0 text-left">
+                  <span data-v-f5998b1f="" id="playlistSubHeader" class="block text-xs text-[#d1bbd6]">Danh sách nhạc</span>
+                  <strong data-v-f5998b1f="" id="currentTrackLabel" class="block truncate text-sm">Hàn River</strong>
+                </span>
+                <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m7 10 5 5 5-5"></path>
+                </svg>
+              </button>
+
+              <label data-v-f5998b1f="" class="flex items-center gap-2 md:ml-3">
+                <svg data-v-f5998b1f="" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path data-v-f5998b1f="" d="M3 9h4l5-4v14l-5-4H3z"></path>
+                  <path data-v-f5998b1f="" id="musicVolWavePath" d="M15 8q4 4 0 8m3-11q7 7 0 14"></path>
+                </svg>
+                <input data-v-f5998b1f="" id="musicVolumeSlider" aria-label="Âm lượng" type="range" min="0" max="1" step="0.01" value="0.4" class="h-10 w-14 cursor-pointer accent-[#ffbe96] lg:w-24" />
+              </label>
+            </div>
+
+            <!-- Ambience & Scene Controls -->
+            <div data-v-f5998b1f="" class="ambience flex items-center gap-1">
+              <button data-v-f5998b1f="" type="button" id="openScenesBtn" class="scene-picker" aria-haspopup="dialog" aria-label="Đổi cảnh · Hoàng hôn" title="Đổi cảnh">
+                <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16v16H4z M4 16l5-5 4 4 3-3 4 4 M15 8h.5"></path>
+                </svg>
+                <span data-v-f5998b1f="" id="currentSceneLabel" class="hidden lg:inline">Hoàng hôn</span>
+                <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)] max-lg:!hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m7 10 5 5 5-5"></path>
+                </svg>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="ambientToggleBtn" class="ambient-toggle" aria-label="Âm thanh môi trường · Sóng vỗ bờ" aria-pressed="false" title="Âm thanh môi trường · Sóng vỗ bờ">
+                <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 10v4 M6 6v12 M10 3v18 M14 8v8 M18 5v14 M22 10v4"></path>
+                </svg>
+                <span data-v-f5998b1f="" id="currentSoundLabel" class="hidden xl:inline">Sóng vỗ bờ</span>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="motionToggleBtn" class="motion" aria-label="Chuyển động" aria-pressed="true" title="Tắt chuyển động">
+                <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path id="motionIconPath" d="M2 8h10a3 3 0 1 0-3-3 M2 12h17a3 3 0 1 0-3-3 M4 16h10a3 3 0 1 1-3 3"></path>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Customizable Countdown / Pomodoro Timer -->
+            <div data-v-f5998b1f="" class="timer flex items-center gap-1 sm:gap-2">
+              <span data-v-f5998b1f="" id="timerStatusLabel" role="status" class="max-lg:sr-only text-sm text-[#d1bbd6]">Tập trung</span>
+
+              <button
+                data-v-f5998b1f=""
+                type="button"
+                id="timerClockBtn"
+                role="timer"
+                class="timer-clock-btn"
+                title="Nhấn để chỉnh thời gian đồng hồ"
+                aria-label="Chỉnh thời gian đồng hồ"
+              >25:00</button>
+
+              <button
+                data-v-f5998b1f=""
+                type="button"
+                id="timerEditBtn"
+                class="timer-edit-btn"
+                aria-label="Tùy chỉnh đồng hồ"
+                title="Tùy chỉnh thời gian & chuông báo"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                </svg>
+              </button>
+
+              <button data-v-f5998b1f="" type="button" id="timerStartBtn" class="start">Bắt đầu</button>
+
+              <button data-v-f5998b1f="" type="button" id="timerResetBtn" aria-label="Đặt lại đồng hồ" title="Đặt lại đồng hồ">
+                <svg data-v-f5998b1f="" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path data-v-f5998b1f="" d="M3 5v6h6M3 11a9 9 0 1 1 2 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <p data-v-f5998b1f="" id="musicErrorAlert" class="px-4 pb-3 text-center text-sm" role="alert" hidden>Không phát được nhạc. Hãy thử lại.</p>
+          <p data-v-f5998b1f="" id="ambientErrorAlert" class="px-4 pb-3 text-center text-sm" role="alert" hidden>Không phát được âm thanh môi trường. Hãy thử lại.</p>
+
+          <!-- Hidden Local Audio File Input -->
+          <input type="file" id="localAudioInput" accept="audio/*,.mp3,.wav,.ogg,.m4a,.flac" multiple hidden />
+
+          <!-- Shared Modal Dialog (Playlist & Scene Picker) -->
+          <dialog data-v-f5998b1f="" id="libraryDialog" aria-labelledby="library-title">
+            <div data-v-f5998b1f="" class="flex max-h-[90dvh] flex-col p-4 sm:p-5">
+              <div data-v-f5998b1f="" class="mb-3 flex items-center justify-between pl-2">
+                <h2 data-v-f5998b1f="" id="library-title" class="text-lg font-semibold">
+                  <span id="dialogTitleText">Danh sách nhạc</span>
+                  <span data-v-f5998b1f="" id="dialogCountText" class="ml-1 text-sm text-[#d1bbd6]">57/57</span>
+                </h2>
+                <button data-v-f5998b1f="" type="button" id="dialogCloseBtn" class="dismiss" aria-label="Đóng">
+                  <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 6l12 12 M18 6 6 18"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Playlist Category Filter, Search, Play Mode & Local Import -->
+              <div id="dialogPlaylistTools" class="playlist-tools" hidden>
+                <div class="cat-pills" id="categoryPillsRoot"></div>
+                <div class="playlist-subrow">
+                  <input type="search" id="trackSearchInput" class="lofi-search-input" placeholder="Tìm tên bài, Piano, Lofi, nghệ sĩ..." />
+                  <button type="button" id="playModeBtn" class="mini-action-btn" title="Đổi chế độ lặp / chuyển bài">🔁 Tự chuyển</button>
+                  <button type="button" id="importAudioBtn" class="mini-action-btn" title="Thêm file nhạc MP3/WAV từ máy tính">+ Nhạc máy</button>
+                </div>
+              </div>
+
+              <!-- Scene Dialog Ambient Controls -->
+              <div data-v-f5998b1f="" id="dialogAmbientSection" class="mb-3 border-b border-white/15 pb-2" hidden>
+                <div data-v-f5998b1f="" class="flex items-center justify-between gap-2">
+                  <button data-v-f5998b1f="" type="button" id="dialogAmbientToggleBtn" class="ambient-toggle" aria-pressed="false">
+                    <svg data-v-f5998b1f="" aria-hidden="true" class="inline-block shrink-0 text-[var(--section-ink)]" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 10v4 M6 6v12 M10 3v18 M14 8v8 M18 5v14 M22 10v4"></path>
+                    </svg>
+                    <span> Âm thanh môi trường</span>
+                  </button>
+                  <input data-v-f5998b1f="" id="ambientVolumeSlider" class="ambient-volume mr-2 h-11 w-1/3 cursor-pointer accent-[#ffbe96]" aria-label="Âm lượng môi trường" type="range" min="0" max="1" step="0.01" value="0.22" />
+                </div>
+                <p data-v-f5998b1f="" id="dialogAmbientError" role="alert" class="text-sm" hidden>Không phát được âm thanh môi trường. Hãy thử lại.</p>
+              </div>
+
+              <!-- Choices List -->
+              <div data-v-f5998b1f="" id="dialogChoicesList" class="relative max-h-[26rem] overflow-y-auto overscroll-contain"></div>
+
+              <!-- Footer Status -->
+              <div data-v-f5998b1f="" class="mt-3 border-t border-white/15 px-2 pt-3 text-sm text-[#d1bbd6]">
+                <p data-v-f5998b1f="" id="dialogFooterNote">Bản Offline · Đã mở khóa đầy đủ nhạc Lofi Chill, Piano, Chill & 5 bối cảnh</p>
+              </div>
+            </div>
+          </dialog>
+
+          <!-- Custom Countdown Timer Settings Dialog -->
+          <dialog id="timerDialog" class="lofi-dialog" aria-labelledby="timer-dialog-title">
+            <div class="flex max-h-[90dvh] flex-col p-4 sm:p-5">
+              <div class="mb-3 flex items-center justify-between pl-1">
+                <h2 id="timer-dialog-title" class="text-lg font-semibold">Tùy chỉnh đồng hồ đếm ngược</h2>
+                <button data-v-f5998b1f="" type="button" id="timerDialogCloseBtn" class="dismiss" aria-label="Đóng">
+                  <svg aria-hidden="true" class="inline-block shrink-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 6l12 12 M18 6 6 18"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <form id="timerConfigForm">
+                <label class="timer-section-label">Chọn nhanh mốc thời gian (phút)</label>
+                <div class="preset-grid" id="timerPresetsRoot"></div>
+
+                <label class="timer-section-label">Nhập thời gian tùy ý (Giờ : Phút : Giây)</label>
+                <div class="time-inputs-grid">
+                  <label class="time-field">
+                    <span>Giờ</span>
+                    <input type="number" id="inputHours" min="0" max="12" value="0" />
+                  </label>
+                  <label class="time-field">
+                    <span>Phút</span>
+                    <input type="number" id="inputMinutes" min="0" max="599" value="25" />
+                  </label>
+                  <label class="time-field">
+                    <span>Giây</span>
+                    <input type="number" id="inputSeconds" min="0" max="59" value="0" />
+                  </label>
+                </div>
+
+                <label class="timer-section-label">Cộng / trừ nhanh vào đồng hồ hiện tại</label>
+                <div class="nudge-row">
+                  <button type="button" class="nudge-btn" data-nudge-sec="-300">-5 phút</button>
+                  <button type="button" class="nudge-btn" data-nudge-sec="-60">-1 phút</button>
+                  <button type="button" class="nudge-btn" data-nudge-sec="60">+1 phút</button>
+                  <button type="button" class="nudge-btn" data-nudge-sec="300">+5 phút</button>
+                  <button type="button" class="nudge-btn" data-nudge-sec="600">+10 phút</button>
+                </div>
+
+                <label class="timer-section-label" for="inputSessionLabel">Nhãn trạng thái hiển thị</label>
+                <input type="text" id="inputSessionLabel" class="lofi-search-input" style="width:100%; height:36px;" maxlength="36" value="Tập trung" placeholder="VD: Tập trung, Ôn thi OOP, Đọc sách..." />
+                <div class="label-chips" id="sessionLabelChips">
+                  <button type="button" class="cat-pill" data-pick-label="Tập trung">Tập trung</button>
+                  <button type="button" class="cat-pill" data-pick-label="Ôn bài">Ôn bài</button>
+                  <button type="button" class="cat-pill" data-pick-label="Lập trình">Lập trình</button>
+                  <button type="button" class="cat-pill" data-pick-label="Đọc sách">Đọc sách</button>
+                  <button type="button" class="cat-pill" data-pick-label="Nghỉ giải lao">Nghỉ giải lao</button>
+                </div>
+
+                <div class="timer-toggle-row">
+                  <span>🔔 Chuông báo êm dịu khi hết giờ</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" id="testChimeBtn" class="mini-action-btn" style="min-height:28px !important; padding:0 8px;">Nghe thử</button>
+                    <input type="checkbox" id="chkTimerBell" checked />
+                  </div>
+                </div>
+
+                <div class="timer-toggle-row">
+                  <span>🔄 Tự chuyển chu kỳ Nghỉ giải lao</span>
+                  <div class="flex items-center gap-2">
+                    <input
+                      type="number"
+                      id="inputBreakMinutes"
+                      min="1"
+                      max="60"
+                      value="5"
+                      title="Số phút nghỉ giải lao"
+                      style="width:52px; height:28px; text-align:center; border-radius:6px; border:1px solid #5c4a66; background:#191225; color:#fff3e9; font-size:0.82rem;"
+                    />
+                    <span class="text-xs text-[#d1bbd6]">phút</span>
+                    <input type="checkbox" id="chkAutoPomodoro" />
+                  </div>
+                </div>
+
+                <div class="mt-4 flex items-center justify-end gap-2 border-t border-white/15 pt-3">
+                  <button type="button" id="timerCancelBtn" class="mini-action-btn" style="border-radius:999px !important; padding:0 16px; min-height:40px !important;">Đóng</button>
+                  <button type="submit" class="primary-peach-btn">Áp dụng thời gian</button>
+                </div>
+              </form>
+            </div>
+          </dialog>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="./lofi.js"></script>
+</body>
+</html>
